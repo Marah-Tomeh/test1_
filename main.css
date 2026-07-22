@@ -1,0 +1,28 @@
+.header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+ul{
+    list-style-type:none ;
+}
+a{
+    text-decoration: none;
+}
+.logo{
+    padding: 28px 165px ;
+}
+
+.list ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+}
+
+.icon ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
